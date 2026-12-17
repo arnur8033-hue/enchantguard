@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "enchantguard",
+	"version": "${version}",
+	"name": "Enchant Guard",
+	"description": "Removes enchantments that do not belong on an item and enchantments that conflict with each other (anvil in creative mode, creative inventory, commands, loot). Fully configurable.",
+	"authors": [
+		"EnchantGuard"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.enchantguard.EnchantGuard"
+		]
+	},
+	"mixins": [
+		"enchantguard.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
